@@ -1,0 +1,72 @@
+[
+  {
+    "seq": 0,
+    "request_id": "S69A-2026-0001",
+    "requesting_agency": "CERT-In",
+    "target_uri": "http://phishing-example-onlinebank.test/login",
+    "legal_ground": "public-order",
+    "legal_ground_text": "Public order",
+    "review_committee_status": "approved",
+    "decision": "Blocked; phishing kit confirmed via sandbox.",
+    "request_date": "2026-07-17T23:28:52Z",
+    "recorded_at": "2026-07-17T23:28:52Z",
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "record_hash": "15c29328cbb9e63d8dbfbc154526f5137faa06153a509779ef7ba0c868095d5f"
+  },
+  {
+    "seq": 1,
+    "request_id": "S69A-2026-0002",
+    "requesting_agency": "Ministry of Home Affairs",
+    "target_uri": "https://propaganda-mirror.test/feed",
+    "legal_ground": "sovereignty",
+    "legal_ground_text": "Sovereignty and integrity of India",
+    "review_committee_status": "approved",
+    "decision": "Blocked on MHA reference; content review annexed.",
+    "request_date": "2026-07-17T23:28:52Z",
+    "recorded_at": "2026-07-17T23:28:52Z",
+    "prev_hash": "15c29328cbb9e63d8dbfbc154526f5137faa06153a509779ef7ba0c868095d5f",
+    "record_hash": "0ec8dbbd17c07385442a4e021f451f20dcc723d9205fe8e7bd27d20941b7ad6a"
+  },
+  {
+    "seq": 2,
+    "request_id": "S69A-2026-0003",
+    "requesting_agency": "State Police Cyber Cell",
+    "target_uri": "https://market.test/illegal-listing-9931",
+    "legal_ground": "incitement",
+    "legal_ground_text": "Preventing incitement to the commission of a cognizable offence",
+    "review_committee_status": "pending",
+    "decision": "Awaiting committee hearing on 2026-07-25.",
+    "request_date": "2026-07-17T23:28:52Z",
+    "recorded_at": "2026-07-17T23:28:52Z",
+    "prev_hash": "0ec8dbbd17c07385442a4e021f451f20dcc723d9205fe8e7bd27d20941b7ad6a",
+    "record_hash": "28982e3a85e22f931d7b68496e08532d97c2d7a3a1dba42a48dc3280b6281842"
+  },
+  {
+    "seq": 3,
+    "request_id": "S69A-2026-0004",
+    "requesting_agency": "MeitY (nodal officer)",
+    "target_uri": "https://leak-mirror.test/defence-docs",
+    "legal_ground": "defence",
+    "legal_ground_text": "Defence of India",
+    "review_committee_status": "approved",
+    "decision": "Blocked; classified-material mirror.",
+    "request_date": "2026-07-17T23:28:52Z",
+    "recorded_at": "2026-07-17T23:28:52Z",
+    "prev_hash": "28982e3a85e22f931d7b68496e08532d97c2d7a3a1dba42a48dc3280b6281842",
+    "record_hash": "5dfe3a4ad6c59c506428b8cdc5bc5ee3e48f3a4d5540bbdd0f291e24fdd495c7"
+  },
+  {
+    "seq": 4,
+    "request_id": "S69A-2026-0005",
+    "requesting_agency": "Grievance Cell",
+    "target_uri": "https://parody-account.test/user/xyz",
+    "legal_ground": "public-order",
+    "legal_ground_text": "Public order",
+    "review_committee_status": "rejected",
+    "decision": "Rejected; protected speech, not a valid ground.",
+    "request_date": "2026-07-17T23:28:52Z",
+    "recorded_at": "2026-07-17T23:28:52Z",
+    "prev_hash": "5dfe3a4ad6c59c506428b8cdc5bc5ee3e48f3a4d5540bbdd0f291e24fdd495c7",
+    "record_hash": "1ae4e0cbb5abe026c8866db540041f27d84b3c5b027540a958cc0e785a3bf037"
+  }
+]

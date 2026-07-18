@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+
+# Register artefacts generated at runtime
+register.demo.json
+register.csv
+affidavit-input.md
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
